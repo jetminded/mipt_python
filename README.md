@@ -10,7 +10,7 @@
 | 3  | Decorators  | [Link](https://github.com/jetminded/mipt_python/blob/py-aut26-foreign/homework/2_3_hw_functions_decorators.ipynb)  | 11.10 23:59 Moscow Time  |
 | 4  | Basic OOP  | [Link](https://github.com/jetminded/mipt_python/blob/py-aut26-foreign/homework/4_baseline_OOP.ipynb)  | 22.10 23:59 Moscow Time  |
 | 5  | Advanced OOP: inheritance, abstract classes  | [Link](https://github.com/jetminded/mipt_python/blob/py-aut26-foreign/homework/5_OOP_columns_tables.ipynb)  | 15.11 23:59 Moscow Time  |
-| 6  | TBA  | TBA  | TBA  |
+| 6  | Iterators, generators, context managers. | [Link](https://github.com/jetminded/mipt_python/blob/py-aut26-foreign/homework/6_columns_tables_part2.ipynb)  |  29.11 23:59 Moscow Time |
 | 7  | TBA  | TBA  | TBA  |
 | 8  | TBA  | TBA  | TBA  |
 
