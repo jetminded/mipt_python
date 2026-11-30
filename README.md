@@ -11,7 +11,7 @@
 | 4  | Basic OOP  | [Link](https://github.com/jetminded/mipt_python/blob/py-aut26-foreign/homework/4_baseline_OOP.ipynb)  | 22.10 23:59 Moscow Time  |
 | 5  | Advanced OOP: inheritance, abstract classes  | [Link](https://github.com/jetminded/mipt_python/blob/py-aut26-foreign/homework/5_OOP_columns_tables.ipynb)  | 15.11 23:59 Moscow Time  |
 | 6  | Iterators, generators, context managers. | [Link](https://github.com/jetminded/mipt_python/blob/py-aut26-foreign/homework/6_columns_tables_part2.ipynb)  |  29.11 23:59 Moscow Time |
-| 7  | TBA  | TBA  | TBA  |
+| 7  | Typing. Numpy.  | [Link](https://github.com/jetminded/mipt_python/blob/py-aut26-foreign/homework/7_typing_pandas.ipynb)  | 12.11 23:59 Moscow Time  |
 | 8  | TBA  | TBA  | TBA  |
 
 ## Course plan
